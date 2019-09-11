@@ -10,4 +10,18 @@ bork-bot is a discord chatbot with a bunch of fun stuff to make the CKC chatroom
 3. While this project is pretty simple - there are a lot of things we can do to make it super streamlined. If you have an idea - bring it up.
 4. Nothing makes it past the validate stage without testing! **This means that super lazy Adam person too.**
 5. Automate. Everything.
+6. **Please remember to use version control! Git is your friend.**
+
+### local environment setup
+The discord API framework has a hard dependency on Python 3.6 - anything higher will bork some of the async calls. We'll be using a specific version of discord for this as well (0.16.12). I prefer working in an IDE like Atom or PyCharm - it's up to you, just make sure you're running the right python interpreter. The application will run on an Ubuntu node in the cloud - so knowing some linux fundamentals will be helpful as well.
+
+Windows
+* [Python 3.6](https://www.python.org/downloads/release/python-360/)
+* [pip](https://www.liquidweb.com/kb/install-pip-windows/)
+* `python -m pip install discord.py==0.16.12`
+
+Mac/Linux
+* `sudo apt install python36`
+* `sudo apt install pip`
+* `python -m pip install discord.py==0.16.12`
 
