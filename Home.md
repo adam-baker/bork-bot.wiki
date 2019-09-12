@@ -25,3 +25,6 @@ Mac/Linux
 * `sudo apt install pip`
 * `python -m pip install discord.py`
 
+### Important Documentation
+[Cogs (Logical Groups of Commands)](https://github.com/adam-baker/bork-bot/wiki/Cogs-(Logical-Groups-of-Commands)
+
