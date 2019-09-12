@@ -1,5 +1,5 @@
 ## bork-bot
-it borks
+![](https://pbs.twimg.com/media/D3D1m0bX0AAoprD?format=jpg&name=900x900)
 
 ### Purpose
 bork-bot is a discord chatbot with a bunch of fun stuff to make the CKC chatroom better. We'll be hosting on AWS and using the base Discord framework instead of a bunch of premade stuff, as this is a learning project more than anything.
